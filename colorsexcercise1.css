@@ -1,0 +1,31 @@
+h1 {
+  background-color: green;  color: seagreen;
+}
+h2 {
+background-color:rebeccapurple:aquamarine color;
+}
+h3 {
+    background-color:indigo ;  color: darkslateblue;
+}
+h4 {
+    background-color: darkorchid; color: darkgreen;
+}
+h5 {
+    background-color: midnightblue; color: mediumseagreen;
+}
+h6 {
+    background-color: khaki; color: forestgreen;
+}
+p { 
+    background-color: darkcyan; color: mediumvioletred;
+} 
+ul {
+  list-style-type: none;
+}
+
+li:nth-child(odd) {
+  color: olive; border-style: solid; border-color: pink; border-width: 2px; }
+
+li:nth-child(even) {
+  color: olivedrab; border-style: solid; border-color: rebeccapurple; border-width: 2px;
+}
